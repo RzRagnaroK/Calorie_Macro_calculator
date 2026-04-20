@@ -1,0 +1,80 @@
+[
+  {
+    "inputs": {
+      "name": "Kumar Raj",
+      "age": 22,
+      "gender": "Male",
+      "weight_kg": 57.02,
+      "weight_raw": 125.7,
+      "height_cm": 167.64,
+      "height_ft": 5.0,
+      "height_in": 6.0,
+      "activity": "Very Active",
+      "goal": "Fat Loss (Cut)",
+      "diet": "High Protein"
+    },
+    "results": {
+      "bmr_mifflin": 1513.0,
+      "bmr_harris": 1531.9,
+      "tdee": 2609.8,
+      "target_calories": 2109.8,
+      "macros": {
+        "protein_pct": 0.4,
+        "carbs_pct": 0.35,
+        "fat_pct": 0.25,
+        "protein_kcal": 843.9,
+        "carbs_kcal": 738.4,
+        "fat_kcal": 527.5,
+        "protein_g": 211.0,
+        "carbs_g": 184.6,
+        "fat_g": 58.6
+      },
+      "bmi": 20.3,
+      "bmi_category": "Normal",
+      "water_ml": 1996.0,
+      "protein_per_kg": 3.7,
+      "weekly_change_kg": -0.45,
+      "projection": [
+        {
+          "week": 0,
+          "weight_kg": 57.0
+        },
+        {
+          "week": 1,
+          "weight_kg": 56.6
+        },
+        {
+          "week": 2,
+          "weight_kg": 56.1
+        },
+        {
+          "week": 3,
+          "weight_kg": 55.7
+        },
+        {
+          "week": 4,
+          "weight_kg": 55.2
+        }
+      ],
+      "tips": [
+        "\ud83d\udcaa Prioritize protein to preserve muscle during a deficit.",
+        "\ud83e\udd57 Fill half your plate with vegetables to stay full on fewer calories.",
+        "\ud83d\udeb6 Add 30 min of daily walking \u2014 it accelerates fat loss without muscle loss."
+      ]
+    },
+    "unit_system": "Imperial",
+    "form": {
+      "name": "Kumar Raj",
+      "age": "22",
+      "weight": "125.7",
+      "height": "",
+      "height_ft": "5",
+      "height_in": "6",
+      "gender": "Male",
+      "activity": "Very Active",
+      "goal": "Fat Loss (Cut)",
+      "diet": "High Protein"
+    },
+    "saved_at": "2026-04-20 15:09:46"
+  }
+]
